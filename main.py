@@ -1,1 +1,1 @@
-print("Hola, bienvenido al laboratorio de Git y GitHub")
+print("Hola,bienvenido al laboratorio de Git y GitHub")
